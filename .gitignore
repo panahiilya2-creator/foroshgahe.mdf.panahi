@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>فروشگاه ام دی اف پناهی</title>
+<style>
+body { font-family: sans-serif; background-color: #2b2b2b; color: white; margin:0; padding:0; }
+header { background-color: #3e2723; padding: 20px; text-align: center; }
+h1 { color: #ffcc80; margin:0; }
+.container { padding: 20px; }
+.contact, .products, .gallery, .map, .services { margin-bottom: 30px; padding: 15px; border-radius: 8px; background-color: #4e342e; }
+a { color: #ffcc80; text-decoration: none; }
+.btn { display:inline-block; margin:5px; padding:10px 15px; background-color:#ffcc80; color:#2b2b2b; border-radius:5px; font-weight:bold; }
+.card { background-color:#3e2723; padding:10px; margin:10px 0; border-radius:8px; }
+.card img { width:100%; height:180px; object-fit:cover; border-radius:5px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>فروشگاه ام دی اف پناهی</h1>
+  <p>مشگین شهر</p>
+</header>
+
+<div class="container">
+
+  <!-- تماس -->
+  <div class="contact">
+    <h2>ارتباط با ما</h2>
+    <p>📞 شماره تماس: 09141517153</p>
+    <p>📱 اینستاگرام: <a href="https://instagram.com/foroshgahe.mdf.panahi50" target="_blank">@foroshgahe.mdf.panahi50</a></p>
+  </div>
+
+  <!-- محصولات -->
+  <div class="products">
+    <h2>محصولات</h2>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=MDF+سفید+18mm" alt="MDF سفید 18mm">
+      <h3>ورق MDF سفید ۱۸mm</h3>
+      <p>قیمت: ۳۲۰,۰۰۰ تومان</p>
+      <a class="btn" href="#">پرداخت آنلاین</a>
+      <a class="btn" href="https://wa.me/989141517153?text=سلام!%20میخواهم%20این%20محصول%20را%20سفارش%20دهم" target="_blank">سفارش واتساپ</a>
+    </div>
+    <!-- می‌تونی کارت‌های بیشتری اضافه کنی -->
+  </div>
+
+  <!-- گالری -->
+  <div class="gallery">
+    <h2>گالری پروژه‌ها</h2>
+    <div class="card"><img src="https://via.placeholder.com/300x180?text=پروژه+1" alt="پروژه 1"></div>
+    <div class="card"><img src="https://via.placeholder.com/300x180?text=پروژه+2" alt="پروژه 2"></div>
+  </div>
+
+  <!-- نقشه -->
+  <div class="map">
+    <h2>آدرس فروشگاه</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.123456789!2d48.3987654321!3d38.4209876543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDI1JzE2LjAiTiA0OMKwMjMnMzAuMCJF!5e0!3m2!1sen!2sir!4v1234567890" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+
+  <!-- خدمات -->
+  <div class="services">
+    <h2>خدمات ما</h2>
+    <ul>
+      <li>برش MDF</li>
+      <li>نوار PVC</li>
+      <li>تامین یراق آلات</li>
+      <li>مشاوره و فروش محصولات چوبی</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</html>
